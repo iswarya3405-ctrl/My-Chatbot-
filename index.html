@@ -1,0 +1,1508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamour Glow | Luxury Cosmetics</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Montserrat:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #ff6b8b;
+            --primary-dark: #ff4d73;
+            --secondary: #9d4edd;
+            --accent: #ff9e00;
+            --dark: #1a1a2e;
+            --light: #ffffff;
+            --light-bg: #fff5f7;
+            --text: #333344;
+            --text-light: #666677;
+            --success: #4caf50;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            --transition: all 0.3s ease;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--text);
+            line-height: 1.7;
+            background-color: var(--light);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Poppins', sans-serif;
+            color: var(--dark);
+            font-weight: 700;
+        }
+
+        .logo-text {
+            font-family: 'Dancing Script', cursive;
+            font-size: 34px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            font-weight: 700;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: var(--light);
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 30px;
+            position: relative;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            font-size: 15px;
+            transition: var(--transition);
+            padding: 5px 0;
+        }
+
+        nav ul li a:hover {
+            color: var(--primary);
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            transition: var(--transition);
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        .nav-icons {
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-icons i {
+            font-size: 20px;
+            margin-left: 20px;
+            color: var(--dark);
+            cursor: pointer;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .nav-icons i:hover {
+            color: var(--primary);
+            transform: translateY(-2px);
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background-color: var(--primary);
+            color: white;
+            font-size: 11px;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, rgba(255,107,139,0.1) 0%, rgba(157,78,221,0.1) 100%);
+            padding: 120px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 40%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80') no-repeat center/cover;
+            border-radius: 20px 0 0 20px;
+            opacity: 0.9;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 55%;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: var(--text-light);
+        }
+
+        .btn {
+            display: inline-block;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            color: var(--light);
+            padding: 16px 36px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(255, 107, 139, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(255, 107, 139, 0.4);
+        }
+
+        .btn::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: 0.5s;
+        }
+
+        .btn:hover::after {
+            left: 100%;
+        }
+
+        /* Products Section */
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+            position: relative;
+        }
+
+        .section-title h2 {
+            font-size: 40px;
+            display: inline-block;
+            position: relative;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            border-radius: 2px;
+        }
+
+        .category-tabs {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .category-tab {
+            padding: 12px 24px;
+            background-color: var(--light);
+            border: 2px solid #eee;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .category-tab:hover, .category-tab.active {
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            color: white;
+            border-color: transparent;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background-color: var(--light);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            z-index: 2;
+        }
+
+        .product-img {
+            height: 250px;
+            width: 100%;
+            background-color: var(--light-bg);
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .product-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .product-card:hover .product-overlay {
+            opacity: 1;
+        }
+
+        .quick-view {
+            background-color: white;
+            color: var(--primary);
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 5px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .quick-view:hover {
+            background-color: var(--primary);
+            color: white;
+            transform: rotate(15deg);
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-brand {
+            color: var(--text-light);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .product-title {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .product-price {
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .product-rating {
+            color: var(--accent);
+            margin-bottom: 15px;
+        }
+
+        .add-to-cart {
+            background-color: var(--light-bg);
+            color: var(--primary);
+            border: none;
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .add-to-cart:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        /* Brands Section */
+        .brands {
+            background-color: var(--light-bg);
+        }
+
+        .brands-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 20px;
+        }
+
+        .brand-card {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .brand-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .brand-logo {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--dark);
+        }
+
+        /* Chatbot Styles */
+        .chatbot-container {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1000;
+        }
+
+        .chatbot-toggle {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            box-shadow: 0 10px 25px rgba(255, 107, 139, 0.4);
+            transition: all 0.4s;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(255, 107, 139, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(255, 107, 139, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(255, 107, 139, 0); }
+        }
+
+        .chatbot-toggle:hover {
+            transform: scale(1.1) rotate(10deg);
+        }
+
+        .chatbot-toggle i {
+            color: var(--light);
+            font-size: 28px;
+        }
+
+        .chatbot-window {
+            position: absolute;
+            bottom: 90px;
+            right: 0;
+            width: 380px;
+            height: 520px;
+            background-color: var(--light);
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+            display: none;
+            flex-direction: column;
+            overflow: hidden;
+            border: 1px solid #eee;
+        }
+
+        .chatbot-header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: var(--light);
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .chatbot-title {
+            display: flex;
+            align-items: center;
+        }
+
+        .chatbot-avatar {
+            width: 45px;
+            height: 45px;
+            background-color: var(--light);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 15px;
+        }
+
+        .chatbot-avatar i {
+            color: var(--primary);
+            font-size: 22px;
+        }
+
+        .chatbot-header h3 {
+            color: var(--light);
+            margin: 0;
+            font-size: 18px;
+        }
+
+        .chatbot-close {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 20px;
+            cursor: pointer;
+            opacity: 0.8;
+            transition: var(--transition);
+        }
+
+        .chatbot-close:hover {
+            opacity: 1;
+            transform: rotate(90deg);
+        }
+
+        .chatbot-messages {
+            flex: 1;
+            padding: 20px;
+            overflow-y: auto;
+            background-color: #fafafa;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .message {
+            margin-bottom: 15px;
+            display: flex;
+            max-width: 85%;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .bot-message {
+            align-self: flex-start;
+        }
+
+        .bot-message .message-content {
+            background-color: var(--light);
+            border-radius: 18px 18px 18px 5px;
+            padding: 14px 18px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+            position: relative;
+        }
+
+        .bot-message .message-content::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: -8px;
+            width: 0;
+            height: 0;
+            border: 8px solid transparent;
+            border-right-color: var(--light);
+            border-bottom-color: var(--light);
+        }
+
+        .user-message {
+            align-self: flex-end;
+        }
+
+        .user-message .message-content {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: var(--light);
+            border-radius: 18px 18px 5px 18px;
+            padding: 14px 18px;
+        }
+
+        .message-content p {
+            margin: 0;
+            line-height: 1.5;
+        }
+
+        .quick-options {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .quick-option {
+            background-color: var(--light-bg);
+            border: 1px solid rgba(255, 107, 139, 0.3);
+            color: var(--primary);
+            padding: 8px 14px;
+            border-radius: 20px;
+            font-size: 12px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .quick-option:hover {
+            background-color: var(--primary);
+            color: var(--light);
+        }
+
+        .chatbot-input-area {
+            padding: 20px;
+            border-top: 1px solid #eee;
+            display: flex;
+            background-color: white;
+        }
+
+        .chatbot-input {
+            flex: 1;
+            padding: 14px 18px;
+            border: 1px solid #ddd;
+            border-radius: 30px;
+            outline: none;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+
+        .chatbot-input:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 2px rgba(255, 107, 139, 0.1);
+        }
+
+        .chatbot-send {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: var(--light);
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            margin-left: 10px;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .chatbot-send:hover {
+            transform: scale(1.05);
+        }
+
+        .chatbot-send i {
+            font-size: 18px;
+        }
+
+        /* Typing indicator */
+        .typing-indicator {
+            display: flex;
+            align-items: center;
+            padding: 10px 18px;
+            background-color: var(--light);
+            border-radius: 18px 18px 18px 5px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+            width: fit-content;
+            margin-bottom: 15px;
+        }
+
+        .typing-indicator span {
+            height: 8px;
+            width: 8px;
+            background-color: #ccc;
+            border-radius: 50%;
+            margin: 0 2px;
+            animation: typing 1.5s infinite ease-in-out;
+        }
+
+        .typing-indicator span:nth-child(1) { animation-delay: 0s; }
+        .typing-indicator span:nth-child(2) { animation-delay: 0.2s; }
+        .typing-indicator span:nth-child(3) { animation-delay: 0.4s; }
+
+        @keyframes typing {
+            0%, 60%, 100% { transform: translateY(0); }
+            30% { transform: translateY(-8px); }
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: var(--light);
+            padding: 70px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-column h3 {
+            color: var(--light);
+            font-size: 20px;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 12px;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            border-radius: 2px;
+        }
+
+        .footer-column p {
+            color: #bbb;
+            margin-bottom: 20px;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-column ul li a {
+            color: #bbb;
+            text-decoration: none;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+        }
+
+        .footer-column ul li a i {
+            margin-right: 10px;
+            color: var(--primary);
+        }
+
+        .footer-column ul li a:hover {
+            color: var(--primary);
+            transform: translateX(5px);
+        }
+
+        .newsletter-form {
+            display: flex;
+            margin-top: 20px;
+        }
+
+        .newsletter-input {
+            flex: 1;
+            padding: 12px 15px;
+            border: none;
+            border-radius: 5px 0 0 5px;
+            outline: none;
+        }
+
+        .newsletter-btn {
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            color: white;
+            border: none;
+            padding: 0 20px;
+            border-radius: 0 5px 5px 0;
+            cursor: pointer;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #999;
+            font-size: 14px;
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .hero::before {
+                width: 45%;
+            }
+            
+            .hero-content {
+                max-width: 50%;
+            }
+            
+            .hero h1 {
+                font-size: 42px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+            }
+            
+            nav ul {
+                margin-top: 20px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 5px 15px;
+            }
+            
+            .nav-icons {
+                margin-top: 20px;
+            }
+            
+            .hero {
+                padding: 80px 0;
+            }
+            
+            .hero::before {
+                display: none;
+            }
+            
+            .hero-content {
+                max-width: 100%;
+                text-align: center;
+            }
+            
+            .hero h1 {
+                font-size: 36px;
+            }
+            
+            .section-title h2 {
+                font-size: 32px;
+            }
+            
+            .chatbot-window {
+                width: 320px;
+                height: 480px;
+                right: 10px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 28px;
+            }
+            
+            .section-title h2 {
+                font-size: 26px;
+            }
+            
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .chatbot-window {
+                width: 300px;
+                right: -10px;
+            }
+            
+            .chatbot-container {
+                bottom: 20px;
+                right: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-text">Glamour Glow</div>
+                
+                <nav>
+                    <ul>
+                        <li><a href="#" class="active">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#brands">Brands</a></li>
+                        <li><a href="#">Skincare</a></li>
+                        <li><a href="#">Makeup</a></li>
+                        <li><a href="#">Offers</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="nav-icons">
+                    <i class="fas fa-search"></i>
+                    <i class="fas fa-heart">
+                        <span class="cart-count">3</span>
+                    </i>
+                    <i class="fas fa-shopping-bag">
+                        <span class="cart-count">2</span>
+                    </i>
+                    <i class="fas fa-user"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content animate__animated animate__fadeIn">
+                <h1>Illuminate Your Beauty</h1>
+                <p>Discover the finest cosmetics from top brands. From vibrant lipsticks to rejuvenating skincare, find everything you need to enhance your natural glow.</p>
+                <a href="#products" class="btn">Explore Collection</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Products</h2>
+            </div>
+            
+            <div class="category-tabs">
+                <div class="category-tab active" data-category="all">All Products</div>
+                <div class="category-tab" data-category="lipstick">Lipsticks</div>
+                <div class="category-tab" data-category="skincare">Skincare</div>
+                <div class="category-tab" data-category="makeup">Makeup</div>
+                <div class="category-tab" data-category="haircare">Hair Care</div>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Lipstick Products -->
+                <div class="product-card" data-category="lipstick">
+                    <div class="product-badge">Bestseller</div>
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1586495777744-4413f21062fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80');">
+                        <div class="product-overlay">
+                            <div class="quick-view"><i class="fas fa-eye"></i></div>
+                            <div class="quick-view"><i class="fas fa-heart"></i></div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">Lakme</div>
+                        <h3 class="product-title">Absolute Matte Lip Color - Baby Pink</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(245)</span>
+                        </div>
+                        <div class="product-price">₹250</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="lipstick">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1586495777744-4413f21062fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80');">
+                        <div class="product-overlay">
+                            <div class="quick-view"><i class="fas fa-eye"></i></div>
+                            <div class="quick-view"><i class="fas fa-heart"></i></div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">Maybelline</div>
+                        <h3 class="product-title">SuperStay Matte Ink - Ruby Red</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(189)</span>
+                        </div>
+                        <div class="product-price">₹299</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <!-- Skincare Product -->
+                <div class="product-card" data-category="skincare">
+                    <div class="product-badge">New</div>
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1556228578-9c360e1d8d34?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80');">
+                        <div class="product-overlay">
+                            <div class="quick-view"><i class="fas fa-eye"></i></div>
+                            <div class="quick-view"><i class="fas fa-heart"></i></div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">Mamaearth</div>
+                        <h3 class="product-title">Vitamin C Face Serum with Turmeric</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(312)</span>
+                        </div>
+                        <div class="product-price">₹599</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <!-- Makeup Product -->
+                <div class="product-card" data-category="makeup">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80');">
+                        <div class="product-overlay">
+                            <div class="quick-view"><i class="fas fa-eye"></i></div>
+                            <div class="quick-view"><i class="fas fa-heart"></i></div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">Lakme</div>
+                        <h3 class="product-title">9 to 5 Primer + Matte Foundation</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(178)</span>
+                        </div>
+                        <div class="product-price">₹450</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Section -->
+    <section id="brands" class="brands">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Trusted Brands</h2>
+            </div>
+            
+            <div class="brands-grid">
+                <div class="brand-card">
+                    <div class="brand-logo">Lakme</div>
+                </div>
+                <div class="brand-card">
+                    <div class="brand-logo">Maybelline</div>
+                </div>
+                <div class="brand-card">
+                    <div class="brand-logo">Mamaearth</div>
+                </div>
+                <div class="brand-card">
+                    <div class="brand-logo">Himalaya</div>
+                </div>
+                <div class="brand-card">
+                    <div class="brand-logo">Patanjali</div>
+                </div>
+                <div class="brand-card">
+                    <div class="brand-logo">Khadi Natural</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Glamour Glow</h3>
+                    <p>Your destination for premium cosmetics. We bring you the best from top brands with quality assurance and excellent customer service.</p>
+                    <div class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Your email">
+                        <button class="newsletter-btn"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="#products"><i class="fas fa-chevron-right"></i> Products</a></li>
+                        <li><a href="#brands"><i class="fas fa-chevron-right"></i> Brands</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Shipping Policy</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Return & Exchange</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Privacy Policy</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-map-marker-alt"></i> 123 Beauty Street, Mumbai</a></li>
+                        <li><a href="#"><i class="fas fa-phone"></i> +91 98765 43210</a></li>
+                        <li><a href="#"><i class="fas fa-envelope"></i> info@glamourglow.com</a></li>
+                    </ul>
+                    <div style="margin-top: 20px;">
+                        <a href="#" style="color: white; margin-right: 15px; font-size: 20px;"><i class="fab fa-instagram"></i></a>
+                        <a href="#" style="color: white; margin-right: 15px; font-size: 20px;"><i class="fab fa-facebook"></i></a>
+                        <a href="#" style="color: white; margin-right: 15px; font-size: 20px;"><i class="fab fa-twitter"></i></a>
+                        <a href="#" style="color: white; font-size: 20px;"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Glamour Glow Cosmetics. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container">
+        <div class="chatbot-toggle" id="chatbotToggle">
+            <i class="fas fa-comment-dots"></i>
+        </div>
+        
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <div class="chatbot-title">
+                    <div class="chatbot-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Beauty Assistant</h3>
+                </div>
+                <button class="chatbot-close" id="chatbotClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="chatbot-messages" id="chatbotMessages">
+                <!-- Messages will appear here -->
+                <div class="message bot-message">
+                    <div class="message-content">
+                        <p>Welcome! to the cosmetics world</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="chatbot-input-area">
+                <input type="text" class="chatbot-input" id="chatInput" placeholder="Type your message...">
+                <button class="chatbot-send" id="sendMessage">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Chatbot functionality with trained conversation flow
+        const chatbotToggle = document.getElementById('chatbotToggle');
+        const chatbotWindow = document.getElementById('chatbotWindow');
+        const chatbotClose = document.getElementById('chatbotClose');
+        const chatInput = document.getElementById('chatInput');
+        const sendMessage = document.getElementById('sendMessage');
+        const chatbotMessages = document.getElementById('chatbotMessages');
+        
+        // Chatbot training data based on the conversation flow
+        const chatbotTraining = {
+            "initial": {
+                message: "Welcome! to the cosmetics world",
+                nextState: "awaiting_response"
+            },
+            "yah": {
+                message: "What do you want to see?",
+                nextState: "awaiting_product_request"
+            },
+            "what products do you have": {
+                message: "We have skin care products, makeup, hair care products, nail care products, fragrance, personal care products.",
+                nextState: "awaiting_specific_request"
+            },
+            "i want to see different shades of lipstick": {
+                message: "Sure mam.",
+                nextState: "awaiting_brand_request"
+            },
+            "what brand do you have": {
+                message: "Lakme, Maybelline, Mamaearth, Himalaya, Patanjali, Khadi Natural.",
+                nextState: "awaiting_brand_selection"
+            },
+            "i want to see the lakme product lipstick": {
+                message: "Yah! sure mam. What shade do you want?",
+                nextState: "awaiting_shade_selection"
+            },
+            "i want to see baby pink shade": {
+                message: "The Lakme Absolute Matte Lip Color in Baby Pink shade is available.",
+                nextState: "awaiting_price_inquiry"
+            },
+            "what is rate of this": {
+                message: "The lipstick is ₹250.",
+                nextState: "awaiting_purchase_decision"
+            },
+            "i will buy it": {
+                message: "Thank you! Your order for Lakme Baby Pink lipstick has been added to cart. Proceed to checkout to complete your purchase.",
+                nextState: "order_confirmed"
+            },
+            "default": {
+                message: "I'm here to help you with cosmetics products. You can ask me about products, brands, shades, or prices.",
+                nextState: "general_assistance"
+            }
+        };
+        
+        // Current chatbot state
+        let chatState = "initial";
+        
+        // Toggle chatbot window
+        chatbotToggle.addEventListener('click', () => {
+            chatbotWindow.style.display = 'flex';
+            chatbotToggle.style.display = 'none';
+            // Add initial message if not already there
+            if (chatbotMessages.children.length === 0) {
+                addBotMessage(chatbotTraining.initial.message);
+                chatState = chatbotTraining.initial.nextState;
+            }
+        });
+        
+        // Close chatbot window
+        chatbotClose.addEventListener('click', () => {
+            chatbotWindow.style.display = 'none';
+            chatbotToggle.style.display = 'flex';
+        });
+        
+        // Send message function
+        function sendUserMessage() {
+            const message = chatInput.value.trim().toLowerCase();
+            if (message === '') return;
+            
+            // Add user message to chat
+            addUserMessage(chatInput.value);
+            
+            // Clear input
+            chatInput.value = '';
+            
+            // Show typing indicator
+            showTypingIndicator();
+            
+            // Generate bot response after a delay
+            setTimeout(() => {
+                removeTypingIndicator();
+                generateBotResponse(message);
+            }, 1000);
+        }
+        
+        // Add user message to chat
+        function addUserMessage(text) {
+            const messageDiv = document.createElement('div');
+            messageDiv.classList.add('message', 'user-message');
+            
+            const contentDiv = document.createElement('div');
+            contentDiv.classList.add('message-content');
+            contentDiv.innerHTML = `<p>${text}</p>`;
+            
+            messageDiv.appendChild(contentDiv);
+            chatbotMessages.appendChild(messageDiv);
+            
+            // Scroll to bottom
+            chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+        }
+        
+        // Add bot message to chat
+        function addBotMessage(text, withQuickOptions = false) {
+            const messageDiv = document.createElement('div');
+            messageDiv.classList.add('message', 'bot-message');
+            
+            const contentDiv = document.createElement('div');
+            contentDiv.classList.add('message-content');
+            
+            if (withQuickOptions && text.includes('What do you want to see?')) {
+                contentDiv.innerHTML = `
+                    <p>${text}</p>
+                    <div class="quick-options">
+                        <div class="quick-option" data-option="lipstick">Lipsticks</div>
+                        <div class="quick-option" data-option="skincare">Skincare</div>
+                        <div class="quick-option" data-option="makeup">Makeup</div>
+                        <div class="quick-option" data-option="brands">Brands</div>
+                    </div>
+                `;
+            } else if (withQuickOptions && text.includes('What shade do you want?')) {
+                contentDiv.innerHTML = `
+                    <p>${text}</p>
+                    <div class="quick-options">
+                        <div class="quick-option" data-option="baby pink">Baby Pink</div>
+                        <div class="quick-option" data-option="ruby red">Ruby Red</div>
+                        <div class="quick-option" data-option="nude">Nude</div>
+                        <div class="quick-option" data-option="coral">Coral</div>
+                    </div>
+                `;
+            } else {
+                contentDiv.innerHTML = `<p>${text}</p>`;
+            }
+            
+            messageDiv.appendChild(contentDiv);
+            chatbotMessages.appendChild(messageDiv);
+            
+            // Add event listeners to quick options if they exist
+            if (withQuickOptions) {
+                setTimeout(() => {
+                    document.querySelectorAll('.quick-option').forEach(option => {
+                        option.addEventListener('click', handleQuickOption);
+                    });
+                }, 100);
+            }
+            
+            // Scroll to bottom
+            chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+        }
+        
+        // Show typing indicator
+        function showTypingIndicator() {
+            const typingDiv = document.createElement('div');
+            typingDiv.classList.add('typing-indicator');
+            typingDiv.id = 'typingIndicator';
+            typingDiv.innerHTML = `
+                <span></span>
+                <span></span>
+                <span></span>
+            `;
+            chatbotMessages.appendChild(typingDiv);
+            chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+        }
+        
+        // Remove typing indicator
+        function removeTypingIndicator() {
+            const typingIndicator = document.getElementById('typingIndicator');
+            if (typingIndicator) {
+                typingIndicator.remove();
+            }
+        }
+        
+        // Generate bot response based on user input and current state
+        function generateBotResponse(userMessage) {
+            let botResponse = chatbotTraining.default.message;
+            let nextState = "general_assistance";
+            
+            // Check for trained responses based on state
+            if (chatState === "awaiting_response" && (userMessage.includes("yah") || userMessage.includes("yes") || userMessage.includes("hello") || userMessage.includes("hi"))) {
+                botResponse = chatbotTraining["yah"].message;
+                nextState = chatbotTraining["yah"].nextState;
+            } else if (chatState === "awaiting_product_request" && (userMessage.includes("product") || userMessage.includes("what do you have"))) {
+                botResponse = chatbotTraining["what products do you have"].message;
+                nextState = chatbotTraining["what products do you have"].nextState;
+            } else if ((chatState === "awaiting_specific_request" || chatState === "awaiting_product_request") && (userMessage.includes("lipstick") || userMessage.includes("shade"))) {
+                botResponse = chatbotTraining["i want to see different shades of lipstick"].message;
+                nextState = chatbotTraining["i want to see different shades of lipstick"].nextState;
+            } else if (chatState === "awaiting_brand_request" && userMessage.includes("brand")) {
+                botResponse = chatbotTraining["what brand do you have"].message;
+                nextState = chatbotTraining["what brand do you have"].nextState;
+            } else if (chatState === "awaiting_brand_selection" && (userMessage.includes("lakme") || userMessage.includes("lakme product"))) {
+                botResponse = chatbotTraining["i want to see the lakme product lipstick"].message;
+                nextState = chatbotTraining["i want to see the lakme product lipstick"].nextState;
+            } else if (chatState === "awaiting_shade_selection" && (userMessage.includes("baby pink") || userMessage.includes("pink"))) {
+                botResponse = chatbotTraining["i want to see baby pink shade"].message;
+                nextState = chatbotTraining["i want to see baby pink shade"].nextState;
+            } else if (chatState === "awaiting_price_inquiry" && (userMessage.includes("rate") || userMessage.includes("price") || userMessage.includes("cost"))) {
+                botResponse = chatbotTraining["what is rate of this"].message;
+                nextState = chatbotTraining["what is rate of this"].nextState;
+            } else if (chatState === "awaiting_purchase_decision" && (userMessage.includes("buy") || userMessage.includes("purchase") || userMessage.includes("order"))) {
+                botResponse = chatbotTraining["i will buy it"].message;
+                nextState = chatbotTraining["i will buy it"].nextState;
+            } else {
+                // Try to match user message directly with training data
+                for (const key in chatbotTraining) {
+                    if (userMessage.includes(key.toLowerCase()) && key !== "default" && key !== "initial") {
+                        botResponse = chatbotTraining[key].message;
+                        nextState = chatbotTraining[key].nextState;
+                        break;
+                    }
+                }
+            }
+            
+            // Update state
+            chatState = nextState;
+            
+            // Add bot response with quick options for certain states
+            const withQuickOptions = nextState === "awaiting_product_request" || nextState === "awaiting_shade_selection";
+            addBotMessage(botResponse, withQuickOptions);
+        }
+        
+        // Handle quick option clicks
+        function handleQuickOption(e) {
+            const option = e.target.getAttribute('data-option');
+            let userMessage = "";
+            
+            if (option === "lipstick") {
+                userMessage = "I want to see different shades of lipstick";
+            } else if (option === "skincare") {
+                userMessage = "What skincare products do you have?";
+            } else if (option === "makeup") {
+                userMessage = "Show me makeup products";
+            } else if (option === "brands") {
+                userMessage = "What brand do you have";
+            } else if (option === "baby pink") {
+                userMessage = "I want to see baby pink shade";
+            } else if (option === "ruby red") {
+                userMessage = "I want to see ruby red shade";
+            } else if (option === "nude") {
+                userMessage = "I want to see nude shade";
+            } else if (option === "coral") {
+                userMessage = "I want to see coral shade";
+            }
+            
+            addUserMessage(userMessage);
+            
+            // Show typing indicator
+            showTypingIndicator();
+            
+            setTimeout(() => {
+                removeTypingIndicator();
+                generateBotResponse(userMessage);
+            }, 1000);
+        }
+        
+        // Event listeners
+        sendMessage.addEventListener('click', sendUserMessage);
+        
+        chatInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                sendUserMessage();
+            }
+        });
+        
+        // Product category tabs
+        document.querySelectorAll('.category-tab').forEach(tab => {
+            tab.addEventListener('click', function() {
+                // Remove active class from all tabs
+                document.querySelectorAll('.category-tab').forEach(t => t.classList.remove('active'));
+                // Add active class to clicked tab
+                this.classList.add('active');
+                
+                const category = this.getAttribute('data-category');
+                const products = document.querySelectorAll('.product-card');
+                
+                products.forEach(product => {
+                    if (category === 'all' || product.getAttribute('data-category') === category) {
+                        product.style.display = 'block';
+                    } else {
+                        product.style.display = 'none';
+                    }
+                });
+            });
+        });
+        
+        // Add to cart buttons
+        document.querySelectorAll('.add-to-cart').forEach(button => {
+            button.addEventListener('click', function() {
+                const productCard = this.closest('.product-card');
+                const productName = productCard.querySelector('.product-title').textContent;
+                const productPrice = productCard.querySelector('.product-price').textContent;
+                
+                // Update cart count
+                const cartCount = document.querySelector('.fa-shopping-bag .cart-count');
+                let count = parseInt(cartCount.textContent);
+                cartCount.textContent = count + 1;
+                
+                // Show confirmation
+                this.textContent = 'Added!';
+                this.style.backgroundColor = 'var(--success)';
+                this.style.color = 'white';
+                
+                setTimeout(() => {
+                    this.textContent = 'Add to Cart';
+                    this.style.backgroundColor = '';
+                    this.style.color = '';
+                }, 2000);
+                
+                // If chatbot is open, show message
+                if (chatbotWindow.style.display === 'flex') {
+                    setTimeout(() => {
+                        addUserMessage(`I added ${productName} to my cart`);
+                        showTypingIndicator();
+                        
+                        setTimeout(() => {
+                            removeTypingIndicator();
+                            addBotMessage(`Great choice! ${productName} has been added to your cart. The price is ${productPrice}. You can proceed to checkout when ready.`);
+                        }, 1000);
+                    }, 500);
+                }
+            });
+        });
+        
+        // Initialize with first bot message
+        setTimeout(() => {
+            if (chatbotMessages.children.length === 0) {
+                addBotMessage(chatbotTraining.initial.message);
+                chatState = chatbotTraining.initial.nextState;
+            }
+        }, 500);
+    </script>
+</body>
+</html>
